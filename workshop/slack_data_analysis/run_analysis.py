@@ -6,7 +6,7 @@ import google.generativeai as genai
 from datetime import datetime
 
 # Configuration
-API_KEY = "AIzaSyD7PpOBoHEGIiBBqL3Hco43BMeSEnmyVAc"
+# Gemini API key comes from the environment (stored in the password manager; ask Frankie)
 API_KEY = os.environ["GEMINI_API_KEY"]
 PROJECT_ID = "xano-fivetran-bq"
 DATASET_ID = "slack_wescope"
